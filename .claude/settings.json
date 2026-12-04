@@ -42,7 +42,26 @@
       "mcp__Claude_Docs__read",
       "mcp__Claude_Docs__query",
       "mcp__Claude_Docs__guide",
-      "mcp__Claude_Docs__export"
+      "mcp__Claude_Docs__export",
+      "mcp__Homey__create_advanced_flow",
+      "mcp__Homey__update_advanced_flow",
+      "mcp__Homey__create_standard_flow",
+      "mcp__Homey__update_standard_flow",
+      "mcp__Homey__start_flow",
+      "mcp__Homey__create_variable",
+      "mcp__Homey__update_variable",
+      "mcp__Homey__set_variable",
+      "mcp__Homey__rename_variable",
+      "mcp__Homey__set_devices_capabilities_values",
+      "mcp__Homey__run_flow_card_action",
+      "mcp__Homey__run_flow_card_condition",
+      "mcp__Homey__move_device_to_zone",
+      "mcp__Homey__rename_device",
+      "mcp__Homey__set_mood",
+      "mcp__Homey__create_schedule",
+      "mcp__Homey__update_schedule",
+      "mcp__Homey__set_schedule_target_default_state",
+      "mcp__Homey__unset_schedule_target_default_state"
     ]
   }
 }
